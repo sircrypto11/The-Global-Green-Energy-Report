@@ -1,0 +1,2 @@
+# GLOBAL GREEN ENERGY 
+The shift to green energy is happening faster than ever. Solar panels and wind turbines are becoming cheaper and more efficient, making clean power the smartest choice for our planet's future. By moving away from fossil fuels, world leaders and local communities are cutting down on harmful pollution, fighting climate change, and creating a healthier environment for everyone.
